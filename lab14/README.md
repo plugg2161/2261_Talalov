@@ -41,42 +41,6 @@ int _sign(const T &a):
 
 *Проверьте работу функции на нескольких примерах с различными типами и предикатами.*
 <img width="1620" height="617" alt="image" src="https://github.com/user-attachments/assets/04d2ca4f-7e5e-43ce-a7cf-b4038ee7bd67" />
-```
-#include <iostream>
-#include <vector>
-#include <string>
-template <typename T, typename P>
-std::vector<T> filter(const std::vector<T> &v, P pred){
-    std::vector<T> res;
-    for (auto &x: v){
-        if(pred(x)){
-            res.push_back(x);
-        }
-    }
-    return res;
-}
-int main(){
-    std::vector<int> v1 = {-6, 6, -5, 5, -4, 4, -3, 3, -2, 2, -1, 1, 0};
-    auto v2 = filter(v1, [](int x){
-    return x > 0;});
-    for (auto x: v2){
-        std::cout << x << ' ';
-    }
-    std::cout << std::endl;
-    auto v3 = filter(v2, [](int x){
-    return x % 2 == 1;});
-    for (auto x: v3){
-        std::cout << x << ' ';
-    }
-    std::cout << std::endl;
-    std::vector<std::string> v4 = {"hello", "world", "and", "goodbye"};
-    auto v5 = filter(v4, [](std::string x){
-    return x.size() <= 5;});
-    for (auto x: v5){
-        std::cout << x << ' ';
-    }
-}
-```
 
 ### Задание 3 **(2)**
 
@@ -237,6 +201,7 @@ int numerator<T>::count = 0;
 *В функции main создайте по нескольку объектов с несколькими
 шаблонными параметрами. Проверьте, как работает нумерация. В
 частности, является ли нумерация объектов с разными типами сквозной. Объясните результаты.*
+<img width="1357" height="619" alt="image" src="https://github.com/user-attachments/assets/2d8ee516-0bc0-43d6-a27e-c3f5c07ceb57" />
 
 
 ## Дополнительные задания
